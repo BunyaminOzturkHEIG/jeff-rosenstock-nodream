@@ -1,3 +1,4 @@
+
 * {
     margin: 0;
     padding: 0;
@@ -34,11 +35,11 @@ header > nav > a {
     margin-left: 2.5rem;
     color: #000;
     text-decoration: none;
-} 
+}
 
 header > nav > a:hover {
     text-decoration: underline;
-} 
+}
 
 section#introduction > * {
     display: inline-block;
@@ -81,7 +82,7 @@ article {
 article > p {
     display: inline-block;
     width: 80%;
-    vertical-align: middle;;
+    vertical-align: middle;
 }
 
 article:last-child {
@@ -103,4 +104,70 @@ button:hover {
 footer {
     text-align: center;
     font-size: 0.5rem;
+}
+
+/* RESPONSIVE DESIGN — MOBILE */
+
+@media (max-width: 768px) {
+
+    html {
+        font-size: 18px;
+    }
+
+    header,
+    section,
+    footer {
+        width: 90%;
+        margin: 2rem auto;
+    }
+
+    header {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.5rem;
+    }
+
+    header > img {
+        display: block;
+        width: 100px;
+    }
+
+    header > nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+
+    header > nav > a {
+        margin-left: 0;
+    }
+
+    section#introduction > * {
+        display: block;
+        width: 100%;
+    }
+
+    section#introduction > .right {
+        margin-left: 0;
+        margin-top: 2rem;
+    }
+
+    h1 {
+        font-size: 12vw;
+    }
+
+    img.sticker {
+        top: -10%;
+        right: -5%;
+        width: 30%;
+    }
+
+    section#description {
+        padding: 2rem 5%;
+    }
+
+    article > p {
+        width: 70%;
+    }
 }
